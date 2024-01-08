@@ -30,7 +30,7 @@ The main view of the plugin at first shows a list of languages represented by fl
 ## groups view ##
 The default view, that will be shown upon entering the plugin.
 <br />
-[[Screenshots/Screenshot_B3W_AutoGroupByLanguage.jpg]]
+[[Screenshot_B3W_AutoGroupByLanguage.jpg]]
 ## sites view ##
 You can order the list of sites by Name or as defined in your local xml.<br />
 [[Screenshots/Screenshot_B3W_Sites_SmallIcons.jpg]]
