@@ -30,10 +30,10 @@ The main view of the plugin at first shows a list of languages represented by fl
 ## groups view ##
 The default view, that will be shown upon entering the plugin.
 <br />
-[[Screenshot_B3W_AutoGroupByLanguage.jpg]]
+![Screenshot_B3W_AutoGroupByLanguage](https://github.com/MediaPortal/mp-onlinevideos2/assets/576542/301f0957-17a7-43ba-aac0-c4d77ec910b0)
 ## sites view ##
 You can order the list of sites by Name or as defined in your local xml.<br />
-[[Screenshots/Screenshot_B3W_Sites_SmallIcons.jpg]]
+![Screenshot_B3W_Sites_SmallIcons](https://github.com/MediaPortal/mp-onlinevideos2/assets/576542/d441093b-52c0-4a1d-8c57-d33fdc0a475c)
 ### site context menu ###
 When a site has configuration options that the user can change, the context menu (F9) will allow to modify them.<br />
 [[Screenshots/Screenshot_B3W_Sites_ContextMenu.jpg]]
@@ -96,7 +96,6 @@ The configuration form for the OnlineVideos plugin has four tabs where you can c
 On the Codec tab, you can test your system for playback of different video types. If playback succeeds here, it will tell you what filter is used to split the file into audio and video and you should have no problems playing files of that type in MediaPortal.
 
 ---
-![Screenshot_B3W_AutoGroupByLanguage](https://github.com/MediaPortal/mp-onlinevideos2/assets/576542/301f0957-17a7-43ba-aac0-c4d77ec910b0)
 ![Screenshot_B3W_Categories](https://github.com/MediaPortal/mp-onlinevideos2/assets/576542/f0685297-28e1-4399-8492-9d4e61bd3f0e)
 ![Screenshot_B3W_Categories_SideMenu](https://github.com/MediaPortal/mp-onlinevideos2/assets/576542/54033736-2516-4a22-8752-57a2c771932c)
 ![Screenshot_B3W_DetailsView_AppleTrailers](https://github.com/MediaPortal/mp-onlinevideos2/assets/576542/5fcca20e-6205-4c3e-a73e-529eae8d6f34)
@@ -104,7 +103,6 @@ On the Codec tab, you can test your system for playback of different video types
 ![Screenshot_B3W_SiteManager_SideMenu](https://github.com/MediaPortal/mp-onlinevideos2/assets/576542/347d5bd2-35fb-4fd4-9110-7b8bc3d362ab)
 ![Screenshot_B3W_Sites_ContextMenu](https://github.com/MediaPortal/mp-onlinevideos2/assets/576542/324628b5-9de2-43c9-a3ef-6db5327b4e51)
 ![Screenshot_B3W_Sites_ListView](https://github.com/MediaPortal/mp-onlinevideos2/assets/576542/e52066d5-7930-4c9f-b290-dff570025c1c)
-![Screenshot_B3W_Sites_SmallIcons](https://github.com/MediaPortal/mp-onlinevideos2/assets/576542/d441093b-52c0-4a1d-8c57-d33fdc0a475c)
 ![Screenshot_B3W_Videos_ContextMenu](https://github.com/MediaPortal/mp-onlinevideos2/assets/576542/ea6805bc-a0c9-4879-a454-c5bcecac0d01)
 ![Screenshot_B3W_Videos_LargeIcons](https://github.com/MediaPortal/mp-onlinevideos2/assets/576542/070cc2c0-05af-428b-812d-a6443b4b52c8)
 ![Screenshot_B3W_Videos_PlaybackOptions](https://github.com/MediaPortal/mp-onlinevideos2/assets/576542/258cbb4b-6823-44ed-9ac0-b7d8b38c1473)
