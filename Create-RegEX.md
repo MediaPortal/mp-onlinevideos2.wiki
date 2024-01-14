@@ -18,13 +18,13 @@ When this part is entered (through the "Create Regex" button), the relevant html
 
 Make sure you have this page visible in your web-browser, that will make the next steps easier.
 First you enter a (part of the) text you are searching for, e.g. one of the Categories you see in your browser. Hit "Find" to go to that particular part of the html.
-Then you have to select the relevant part (this requires some experience) and click on the [[https://raw.githubusercontent.com/offbyoneBB/mp-onlinevideos2/master/SiteParser/Resources/curved.png]]. This will overwrite the text selected in the top-left pane with the selected text of the right part.
+Then you have to select the relevant part (this requires some experience) and click on the ![curved](https://github.com/MediaPortal/mp-onlinevideos2/assets/576542/25eb61bb-2cc7-4f70-88ad-6351208fdbfe). This will overwrite the text selected in the top-left pane with the selected text of the right part.
 
-Then for all the pieces in the top-left pane that you recognize (e.g. the name, the URL etc) you select them, choose the kind of item that it represents, and click "[[https://raw.githubusercontent.com/offbyoneBB/mp-onlinevideos2/master/SiteParser/Resources/arrowDn.png]]Insert"
+Then for all the pieces in the top-left pane that you recognize (e.g. the name, the URL etc) you select them, choose the kind of item that it represents, and click "![arrowDn](https://github.com/MediaPortal/mp-onlinevideos2/assets/576542/2d9287be-6f7e-4044-b2ae-e0d096a4e1c9)Insert"
 
 For all the remaining data, you can select parts, and choose e.g. "skip to" (multiple chars), "skip to single char" or "optional".
 
-After that, you can click "Test[[https://raw.githubusercontent.com/offbyoneBB/mp-onlinevideos2/master/SiteParser/Resources/Intersect.png]] " to see the results of your regex.
+After that, you can click "Test[[![Intersect](https://github.com/MediaPortal/mp-onlinevideos2/assets/576542/a8b5e68f-520c-4f02-ba7f-2d50049d4fef)]] " to see the results of your regex.
 
 You have to play with this to get some experience, because if you leave too much data in your regex, there will only be 1 match instead of a list, and if you remove too much, there will be more matches than you actually want.
 
