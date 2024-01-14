@@ -1,3 +1,4 @@
+
 # Table of Contents #
 * [Introduction](#introduction)
 * [Description](#description)
@@ -11,7 +12,7 @@
 
 The SiteParser is a tool that can be used for creating the necessary configuration parameters to add to the OnlineVideoSites.xml
 
-You can start the siteparser by clicking this [[https://raw.githubusercontent.com/offbyoneBB/mp-onlinevideos2/master/OnlineVideos.MediaPortal1/Resources/CreateSite.png]] button in the Online Videos Configuration, Sites-Tab
+You can start the siteparser by clicking this ![CreateSite](https://github.com/MediaPortal/mp-onlinevideos2/assets/576542/8e7ee38a-8bde-457e-9532-f43370d67c40) button in the Online Videos Configuration, Sites-Tab
 Or start the program "Onlinevideos.SiteCreator" in the Mediaportal Installation directory
 
 # Description #
