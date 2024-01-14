@@ -86,9 +86,9 @@ The configuration form for the OnlineVideos plugin has four tabs where you can c
   * edit settings that the util of that site exposes (e.g. quality for videos on YouTube)<br />![Screenshot_Configuration](https://github.com/MediaPortal/mp-onlinevideos2/assets/576542/527f239f-d07b-4c88-96fd-646e9ed8b98a)
 
 ### How to add live-streams ###
-  * Create a new site ( [[https://raw.githubusercontent.com/offbyoneBB/mp-onlinevideos2/master/OnlineVideos.MediaPortal1/Resources/Add.png]] ) or select the site where you want to add the live streams and press Edit ([[https://raw.githubusercontent.com/offbyoneBB/mp-onlinevideos2/master/OnlineVideos.MediaPortal1/Resources/edit.png]]).
-  * Create a new group ([[https://raw.githubusercontent.com/offbyoneBB/mp-onlinevideos2/master/OnlineVideos.MediaPortal1/Resources/NewFolder.png]]) in the lower part and fill the name and optional url of a logo
-  * Select that group and add a new stream([[https://raw.githubusercontent.com/offbyoneBB/mp-onlinevideos2/master/OnlineVideos.MediaPortal1/Resources/tv.png]])
+  * Create a new site ( ![Add](https://github.com/MediaPortal/mp-onlinevideos2/assets/576542/fd62e724-8e2d-45c5-96c0-0f7026cf54f2) ) or select the site where you want to add the live streams and press Edit (![edit](https://github.com/MediaPortal/mp-onlinevideos2/assets/576542/44424217-d07f-47d3-901f-cadb527f1328)).
+  * Create a new group (![NewFolder](https://github.com/MediaPortal/mp-onlinevideos2/assets/576542/2f21b931-5bf4-4b7b-9718-ff7c10015363)) in the lower part and fill the name and optional url of a logo
+  * Select that group and add a new stream(![tv](https://github.com/MediaPortal/mp-onlinevideos2/assets/576542/2be7b0d1-825d-4d82-8074-5210aaa67769))
   * Fill the streamname, streamUrl (remember: this must be the direct url of the stream, and not some url to a page with a flashplayer playing that stream), and optionally the url of the logo.
   * Save, Start Mediaportal and enjoy.
 
