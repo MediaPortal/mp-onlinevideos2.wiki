@@ -4,6 +4,7 @@ Examples are [YouTube](http://www.youtube.com/) and [wwitv](http://www.wwitv.com
 
 The videos/streams can be discovered by reading RSS feeds, parsing HTML, programming against provided APIs or directly adding urls of live streams. Only direct links to video files or streams (.flv, .mp4, ...) are supported, because they will be rendered using [directshow](http://wikipedia.org/wiki/DirectShow). This allows usage of your favorite codecs to control audio and video quality (e.g. using ffdshow you can upscale low quality videos as well as upmix stereo sound and output to spdif) and gives the best integration with MediaPortal.
 
+Remark: The information below are only valid for MediaPortal 1. For MediaPortal 2 please refer to our [wiki](https://www.team-mediaportal.com/wiki/display/MediaPortal2/Online+Videos).
 
 ---
 
